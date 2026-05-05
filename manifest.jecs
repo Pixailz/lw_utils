@@ -1,0 +1,9 @@
+ID: PixLogicWorldUtils
+Name: Pixailz Logic World Utils
+Author: Pixailz
+Version: 0.0.1
+Priority: 1
+
+Dependencies:
+    - EccsLogicWorldAPI
+    - HarmonyForLogicWorld
